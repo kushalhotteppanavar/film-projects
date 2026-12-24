@@ -86,34 +86,62 @@
     <main class="max-w-6xl mx-auto px-4 sm:px-6">
 
         <!-- Hero Section -->
-        <section id="about" class="pt-16 sm:pt-24 pb-16 sm:pb-20">
-            <div class="max-w-3xl">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-amber-500/25 bg-amber-500/10 text-amber-300 text-xs font-medium mb-6">
-                    Director • Screenwriter • Editor • Actor
+        <section id="about" class="pt-14 sm:pt-20 pb-16 sm:pb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <div class="lg:col-span-7">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-amber-500/25 bg-amber-500/10 text-amber-300 text-xs font-medium mb-6">
+                        Director • Screenwriter • Editor • Actor
+                    </div>
+
+                    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-4">
+                        Kushal G Hotteppanavar
+                    </h1>
+
+                    <p class="text-lg sm:text-xl font-medium text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-zinc-100 to-amber-300 mb-6">
+                        Filmmaker & Visual Storyteller
+                    </p>
+
+                    <p class="text-base sm:text-lg text-zinc-400 leading-relaxed mb-8">
+                        Hi, I'm Kushal — a passionate filmmaker and storyteller who loves bringing ideas to life through visuals. I work as a director, actor, cinematographer, screenwriter, and editor, creating short films and reels that blend emotion, creativity, and strong visual storytelling. I enjoy exploring different themes from intense drama to experimental concepts and believe every frame should tell a part of the story.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a href="#works" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-zinc-950 text-sm font-semibold hover:bg-zinc-200 transition-colors">
+                            Explore Works
+                        </a>
+                        <a href="https://www.instagram.com/kushal_kgh?fqnt=MWJ3d3A4cHltMjZrNQ==" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/15 bg-white/5 text-white text-sm font-semibold hover:bg-white/10 transition-colors">
+                            Instagram
+                        </a>
+                        <a href="https://www.instagram.com/kushonfilm.wav?hvrq=eWNiaWowMWpkNWFi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/15 bg-white/5 text-white text-sm font-semibold hover:bg-white/10 transition-colors">
+                            Kush On Film
+                        </a>
+                    </div>
                 </div>
 
-                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-4">
-                    Kushal G Hotteppanavar
-                </h1>
-
-                <p class="text-lg sm:text-xl font-medium text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-zinc-100 to-amber-300 mb-6">
-                    Filmmaker & Visual Storyteller
-                </p>
-
-                <p class="text-base sm:text-lg text-zinc-400 leading-relaxed mb-8">
-                    Hi, I'm Kushal — a passionate filmmaker and storyteller who loves bringing ideas to life through visuals. I work as a director, actor, cinematographer, screenwriter, and editor, creating short films and reels that blend emotion, creativity, and strong visual storytelling. I enjoy exploring different themes from intense drama to experimental concepts and believe every frame should tell a part of the story.
-                </p>
-
-                <div class="flex flex-wrap items-center gap-4">
-                    <a href="#works" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-zinc-950 text-sm font-semibold hover:bg-zinc-200 transition-colors">
-                        Explore Works
-                    </a>
-                    <a href="https://www.instagram.com/kushal_kgh?fqnt=MWJ3d3A4cHltMjZrNQ==" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/15 bg-white/5 text-white text-sm font-semibold hover:bg-white/10 transition-colors">
-                        Instagram
-                    </a>
-                    <a href="https://www.instagram.com/kushonfilm.wav?hvrq=eWNiaWowMWpkNWFi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/15 bg-white/5 text-white text-sm font-semibold hover:bg-white/10 transition-colors">
-                        Kush On Film
-                    </a>
+                <!-- Side Portrait / Intro Photo -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-sm lg:max-w-none">
+                        <div class="absolute -inset-2 rounded-[2rem] bg-gradient-to-tr from-amber-500/20 via-transparent to-indigo-500/20 blur-xl pointer-events-none"></div>
+                        <figure class="relative overflow-hidden rounded-3xl border border-white/15 bg-[#111114] shadow-2xl">
+                            <div class="aspect-[4/5] w-full bg-gradient-to-br from-zinc-900 via-[#111114] to-amber-500/10 flex items-center justify-center">
+                                <!-- Replace kushal-portrait.jpg with your photo path -->
+                                <img
+                                    src="kushal-portrait.jpg"
+                                    alt="Kushal G Hotteppanavar portrait"
+                                    class="h-full w-full object-cover object-top"
+                                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                                />
+                                <div class="hidden flex-col items-center justify-center p-6 text-center">
+                                    <span class="font-mono text-xs uppercase tracking-widest text-amber-400 mb-2">Intro Photo</span>
+                                    <span class="text-sm text-zinc-400">Add <code class="text-zinc-200">KGH_profile.jpg</code> next to this HTML file.</span>
+                                </div>
+                            </div>
+                            <figcaption class="flex items-center justify-between gap-2 px-4 py-3 border-t border-white/10 bg-[#0d0d10]/90 text-xs font-mono text-zinc-400">
+                                <span>Kushal G H</span>
+                                <span class="text-amber-300/90">Kush On Film • KDC</span>
+                            </figcaption>
+                        </figure>
+                    </div>
                 </div>
             </div>
         </section>
